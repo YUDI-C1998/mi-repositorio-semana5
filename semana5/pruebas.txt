@@ -1,0 +1,14 @@
+﻿Pruebas de rutas del servidor:
+
+1. http://localhost:3000
+   - Muestra: "Servidor activo"
+   - Es la ruta principal que confirma que el servidor está funcionando
+
+2. http://localhost:3000/saludo
+   - Muestra: "Hola comunidad"
+   - Es una ruta simple que devuelve un saludo genérico
+
+3. http://localhost:3000/mensaje/juan
+   - Muestra: "Hola juan"
+   - Es una ruta dinámica que recibe un parámetro (nombre)
+   - Si cambio "juan" por otro nombre, el mensaje se personaliza

@@ -1,0 +1,17 @@
+﻿¿QUÉ HACE LA RUTA POST /REPORTE?
+
+Esta ruta recibe datos enviados por el cliente a través del método HTTP POST.
+Específicamente:
+- Espera recibir un objeto JSON con una propiedad "mensaje"
+- Extrae ese mensaje del cuerpo de la solicitud (req.body.mensaje)
+- Responde con un objeto JSON que contiene:
+  * estado: "Reporte recibido" (confirmación)
+  * mensaje: el mensaje original enviado
+
+PARA QUÉ PODRÍA SERVIR EN UNA APLICACIÓN COMUNITARIA:
+
+1. Reporte de incidencias: Vecinos reportan baches, fugas de agua, alumbrado dañado
+2. Alertas de seguridad: Reportar situaciones sospechosas o emergencias
+3. Quejas o sugerencias: Sistema para recibir retroalimentación de servicios
+4. Notificaciones de eventos: Registrar actividades comunitarias
+5. Solicitud de ayuda: Vecinos que necesitan asistencia

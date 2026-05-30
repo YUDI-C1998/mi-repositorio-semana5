@@ -1,0 +1,7 @@
+﻿¿Cómo podrían las APIs ayudar a que las comunidades compartan información?
+
+Las APIs permitirían centralizar toda la comunicación comunitaria en un sistema organizado. Los vecinos podrían reportar problemas (baches, fugas, alumbrado dañado) y estos se clasificarían automáticamente por categoría y ubicación.
+
+Los administradores podrían dar seguimiento a cada reporte y actualizar su estado. En caso de emergencias (incendios, inundaciones), la API podría notificar a toda la comunidad instantáneamente.
+
+Además, se podrían generar estadísticas de los problemas más frecuentes para priorizar soluciones. Una API permitiría acceder a esta información desde cualquier dispositivo (web, móvil), haciendo la comunicación comunitaria más eficiente y transparente.
